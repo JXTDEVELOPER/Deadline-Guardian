@@ -1,0 +1,6 @@
+{
+  "name": "Deadline Guardian",
+  "description": "Autonomous AI Chief of Staff that processes brain dumps into prioritized, actionable schedules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
